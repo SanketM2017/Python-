@@ -1,0 +1,26 @@
+EmployeeID,FirstName,LastName,Email,Phone,HireDate,Department,JobTitle,Salary,ManagerID
+1,Manikya,Ghose,manikya.ghose@example.com,+919852393249,2018-02-16,Operations,Sales Executive,664426.81,17.0
+2,Ranbir,Tandon,ranbir.tandon@example.com,1618975496,2020-11-09,Marketing,Support Engineer,1355920.3,
+3,Pihu,Dewan,pihu.dewan@example.com,06364482725,2020-01-07,Finance,Sales Executive,483454.26,
+4,Saanvi,Kumer,saanvi.kumer@example.com,+912064228394,2020-01-17,Support,Operations Lead,1492779.03,
+5,Rohan,Sodhi,rohan.sodhi@example.com,+913395241189,2018-12-02,Finance,Marketing Specialist,511371.55,3.0
+6,Ishaan,Ranganathan,ishaan.ranganathan@example.com,+910201604163,2022-10-06,Marketing,Financial Analyst,654495.9,9.0
+7,Zaina,Zacharia,zaina.zacharia@example.com,8338039730,2021-04-30,Marketing,Marketing Specialist,468374.65,
+8,Nehmat,Sankar,nehmat.sankar@example.com,+912422999077,2024-10-07,Sales,Support Engineer,994068.31,13.0
+9,Indranil,Trivedi,indranil.trivedi@example.com,00437199619,2023-02-21,IT,Marketing Specialist,751463.22,6.0
+10,Samaira,Sahota,samaira.sahota@example.com,04597922318,2022-09-29,Marketing,Operations Lead,750002.01,
+11,Raghav,Venkataraman,raghav.venkataraman@example.com,+916018263331,2023-02-15,Support,HR Manager,1436621.12,
+12,Madhav,Lal,madhav.lal@example.com,9824636070,2016-09-08,Finance,Support Engineer,1444927.34,
+13,Divit,Jayaraman,divit.jayaraman@example.com,+915243263983,2019-10-15,Finance,Financial Analyst,566159.87,21.0
+14,Indranil,Handa,indranil.handa@example.com,02154948400,2021-04-24,Marketing,Operations Lead,1187519.23,5.0
+15,Aradhya,Apte,aradhya.apte@example.com,+914460520827,2021-02-08,Finance,HR Manager,1218641.11,18.0
+16,Manikya,Jhaveri,manikya.jhaveri@example.com,2157095073,2022-10-11,Support,HR Manager,771507.78,
+17,Khushi,Doshi,khushi.doshi@example.com,+913973512282,2021-10-01,Finance,Operations Lead,1491404.24,1.0
+18,Rasha,Goel,rasha.goel@example.com,00881709109,2022-02-27,Operations,Operations Lead,1210615.44,16.0
+19,Azad,Dash,azad.dash@example.com,+916612302166,2019-02-14,Operations,HR Manager,1491159.56,21.0
+20,Vaibhav,Tailor,vaibhav.tailor@example.com,07242523613,2020-03-27,IT,Operations Lead,1450783.02,
+21,Navya,Lanka,navya.lanka@example.com,00394648902,2017-06-12,Operations,Sales Executive,864728.61,17.0
+22,Shamik,Datta,shamik.datta@example.com,+915889879014,2024-11-06,Finance,HR Manager,746687.67,20.0
+23,Vaibhav,Bal,vaibhav.bal@example.com,6982866327,2021-04-01,HR,Marketing Specialist,1249394.53,21.0
+24,Kanav,Dugar,kanav.dugar@example.com,05538023111,2016-03-23,Operations,Marketing Specialist,1163464.82,6.0
+25,Lakshit,Dua,lakshit.dua@example.com,9302868368,2025-07-27,Support,Financial Analyst,1407606.38,21.0

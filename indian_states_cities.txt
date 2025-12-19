@@ -1,0 +1,130 @@
+State: Maharashtra
+Cities:
+  Mumbai - 9462330
+  Pune - 7691291
+  Nagpur - 14531367
+  Nashik - 13633256
+  Thane - 14090417
+  Aurangabad - 1951274
+  Solapur - 14085464
+  Amravati - 502092
+  Kolhapur - 8195485
+  Latur - 14108991
+
+State: Karnataka
+Cities:
+  Bengaluru - 13842497
+  Mysuru - 4792181
+  Mangaluru - 3264633
+  Hubli - 9143486
+  Belagavi - 10774462
+  Ballari - 13562161
+  Shivamogga - 4413324
+  Davangere - 14797648
+  Raichur - 2029815
+  Udupi - 14410370
+
+State: Tamil Nadu
+Cities:
+  Chennai - 3243017
+  Coimbatore - 9736239
+  Madurai - 12378548
+  Tiruchirappalli - 13815433
+  Salem - 6024819
+  Tirunelveli - 9900047
+  Erode - 5070088
+  Thoothukudi - 12615704
+  Dindigul - 14958536
+  Vellore - 734732
+
+State: Uttar Pradesh
+Cities:
+  Lucknow - 13884042
+  Kanpur - 3736870
+  Varanasi - 14505875
+  Agra - 8265389
+  Meerut - 7761126
+  Ghaziabad - 11927190
+  Noida - 7082717
+  Aligarh - 6274062
+  Moradabad - 2811848
+  Saharanpur - 12734777
+
+State: Gujarat
+Cities:
+  Ahmedabad - 4985492
+  Surat - 2305925
+  Vadodara - 10213056
+  Rajkot - 13389099
+  Bhavnagar - 1866615
+  Gandhinagar - 8755799
+  Jamnagar - 2069858
+  Junagadh - 3427852
+  Anand - 1665714
+  Mehsana - 8743169
+
+State: West Bengal
+Cities:
+  Kolkata - 11329205
+  Howrah - 3870013
+  Durgapur - 11482205
+  Asansol - 9075259
+  Siliguri - 7525511
+  Bardhaman - 5503380
+  Malda - 7642571
+  Kharagpur - 13716740
+  Haldia - 8775546
+  Raiganj - 14249898
+
+State: Rajasthan
+Cities:
+  Jaipur - 10121144
+  Jodhpur - 9268295
+  Udaipur - 14789640
+  Kota - 10983357
+  Bikaner - 11346391
+  Ajmer - 6557005
+  Alwar - 6997731
+  Bhilwara - 5178095
+  Tonk - 14928737
+  Bharatpur - 13294368
+
+State: Andhra Pradesh
+Cities:
+  Vijayawada - 2817046
+  Visakhapatnam - 1228758
+  Guntur - 11776899
+  Nellore - 14683655
+  Tirupati - 14398492
+  Kurnool - 8745947
+  Anantapur - 13374224
+  Rajahmundry - 4189459
+  Eluru - 7013306
+  Chittoor - 6143496
+
+State: Telangana
+Cities:
+  Hyderabad - 612988
+  Warangal - 6416646
+  Nizamabad - 8962149
+  Karimnagar - 14475098
+  Khammam - 1629873
+  Mahbubnagar - 14533318
+  Ramagundam - 11207913
+  Suryapet - 13025723
+  Nalgonda - 9879276
+  Adilabad - 8165668
+
+State: Kerala
+Cities:
+  Thiruvananthapuram - 13893992
+  Kochi - 14085128
+  Kozhikode - 9695279
+  Thrissur - 9872617
+  Alappuzha - 1524948
+  Palakkad - 9284804
+  Kannur - 5465028
+  Kollam - 7006263
+  Malappuram - 6646477
+  Kottayam - 4655797
+End of the file
